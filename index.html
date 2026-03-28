@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciando el viaje de nuestra Comunidad Virtual de Aprendizaje - Módulo 0 EVA</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- MENÚ STICKY MEJORADO -->
+    <nav class="sticky-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="images/m0logo.png" alt="Logo Módulo 0" class="brand-logo">
+                <div class="brand-text">
+                    <strong>Módulo 0 · Comunidades Virtuales de Aprendizaje</strong>
+                    <span>Iniciando el viaje de nuestra Comunidad</span>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#taller">El taller</a></li>
+                <li><a href="#cronograma">Cronograma</a></li>
+                <li><a href="#presentacion">Nos presentamos</a></li>
+                <li><a href="#origen">De dónde venimos</a></li>
+                <li><a href="#diagnostico">Diagnóstico</a></li>
+                <li><a href="#recorrido">Recorrido del aula</a></li>
+                <li><a href="#gamificacion">Gamificación</a></li>
+                <li><a href="#comunidad">Comunidad</a></li>
+                <li><a href="#cocina">Cocina del aula</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN HERO CON METÁFORA DE HUELLAS -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="eyebrow">👣 Dejando huellas, construyendo comunidad, aprendiendo juntos</div>
+                <h1>Iniciando el viaje de nuestra Comunidad Virtual de Aprendizaje</h1>
+                <p class="hero-lead">
+                    Este micrositio presenta el <strong>Taller sincrónico del Módulo 0</strong>, un espacio pensado para abrir el recorrido, 
+                    conocernos, explorar el aula virtual y empezar a construir una <strong>comunidad de aprendizaje</strong> con sentido, 
+                    participación y acompañamiento. Cada paso que des, cada huella que dejes, suma a la construcción colectiva.
+                </p>
+                <div class="cta-row">
+                    <a href="#cronograma" class="btn btn-primary">Ver cronograma</a>
+                    <button class="btn btn-secondary" onclick="openModal('modal-taller')">¿Por qué taller?</button>
+                    <a href="https://t.me/+F5eRPY07ezw3MjAx" target="_blank" class="btn btn-light">Sumarse a Telegram</a>
+                </div>
+                <div class="mini-stats">
+                    <div class="mini-stat">
+                        <strong>23/03 → 19/04</strong>
+                        <span>Duración del módulo</span>
+                    </div>
+                    <div class="mini-stat">
+                        <strong>2 encuentros</strong>
+                        <span>Viernes 27/03 y 17/04 · 18:30</span>
+                    </div>
+                    <div class="mini-stat">
+                        <strong>1 comunidad</strong>
+                        <span>Aprender con otros desde el inicio</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <div class="floating-badge">Viaje + comunidad + exploración</div>
+                    <img src="images/jade-rivera-three-removebg-preview.png" alt="Exploración y comunidad">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: ¿POR QUÉ ES TALLER? -->
+    <section id="taller" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">El taller</span>
+                <h2>¿Por qué hablamos de taller y no solo de módulo?</h2>
+            </div>
+
+            <div class="grid-3">
+                <article class="card">
+                    <div class="feature-icon">🧭</div>
+                    <h3>Porque inicia un viaje compartido</h3>
+                    <p>El taller propone una lógica de <strong>entrada activa</strong>: no solo presentamos contenidos, sino que habilitamos preguntas, vínculos, reconocimiento mutuo. Desde el comienzo, el foco está en <strong>hacer con otros</strong>.</p>
+                    <button class="btn-expand" onclick="openModal('modal-viaje')">Entender más</button>
+                </article>
+                <article class="card">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Porque se aprende poniendo en juego</h3>
+                    <p>Un taller invita a <strong>explorar, dialogar, probar, compartir y revisar</strong>. Combinamos explicación, interacción, recorrido guiado y momentos de participación que dan forma a la comunidad.</p>
+                    <button class="btn-expand" onclick="openModal('modal-juego')">Entender más</button>
+                </article>
+                <article class="card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Porque la comunidad se cultiva</h3>
+                    <p>La virtualidad no impide hacer taller: nos desafía a crear espacios donde la participación, la escucha y el interaprendizaje son reales. La comunidad no es un decorado; es el corazón.</p>
+                    <button class="btn-expand" onclick="openModal('modal-comunidad-cultiva')">Entender más</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: CRONOGRAMA -->
+    <section id="cronograma" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Línea de tiempo</span>
+                <h2>Cronograma del módulo</h2>
+                <p class="subtitle">Un viaje con paradas, desafíos y celebraciones</p>
+            </div>
+
+            <div class="progress-journey">
+                <div>
+                    <strong>Tu progreso en el módulo</strong>
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="stops">
+                    <div class="stop">Inicio</div>
+                    <div class="stop">Desafío 1</div>
+                    <div class="stop">Desafío 2</div>
+                    <div class="stop">Bonus</div>
+                    <div class="stop">Aprobado</div>
+                </div>
+            </div>
+
+            <div class="timeline" style="margin-top: 28px;">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>📍 Hasta 2 de abril: INICIO Y ANTESALA</h4>
+                        <p><strong>Tipo:</strong> Actividades individuales</p>
+                        <p>Primer encuentro sincrónico, recorrido del aula, presentación en el Padlet, diagnóstico inicial. Aquí comenzamos a reconocernos y a explorar el espacio. Cada acción que realizas deja una huella en la comunidad.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>🎯 Desafío 1 (aprox. 10 días)</h4>
+                        <p><strong>Tipo:</strong> Actividad grupal</p>
+                        <p>Trabajamos juntos en el primer desafío. Este es un momento clave para la colaboración y el aprendizaje en comunidad. Dejamos huellas de nuestro trabajo colectivo.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>🎯 Desafío 2 (aprox. 10 días · Hasta 19 de abril)</h4>
+                        <p><strong>Tipo:</strong> Actividad grupal</p>
+                        <p>Continuamos con el segundo desafío. Consolidamos lo aprendido y profundizamos en la construcción colaborativa. Nuestras huellas se multiplican.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h4>⭐ Bonus Track (paralelo a todo)</h4>
+                        <p><strong>Tipo:</strong> Actividades individuales opcionales</p>
+                        <p>Puedes hacer estos desafíos en cualquier momento, en paralelo a los desafíos grupales. Son oportunidades para profundizar, dejar más huellas y ganar insignias adicionales.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top: 28px;">
+                <h3 style="color: var(--c6); margin-top: 0;">✓ Requisitos para aprobar</h3>
+                <ul style="list-style: none; margin: 16px 0; margin-left: 0;">
+                    <li style="margin-bottom: 12px; padding-left: 30px; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--c1); font-weight: bold;">✓</span>
+                        <strong>4 insignias obligatorias:</strong> Completar los 4 módulos/desafíos principales (Primeros pasos, Desafío 1, Desafío 2, y Diálogo en foro)
+                    </li>
+                    <li style="margin-bottom: 12px; padding-left: 30px; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--c1); font-weight: bold;">✓</span>
+                        <strong>Mínimo 2 Bonus Track:</strong> Además de las 4 insignias obligatorias, debes completar al menos 2 de los desafíos bonus
+                    </li>
+                    <li style="margin-bottom: 0; padding-left: 30px; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--c1); font-weight: bold;">✓</span>
+                        <strong>Participación activa:</strong> Dejar huellas en el aula (marcar como hecho, descargar recursos, participar en espacios colaborativos)
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: NOS PRESENTAMOS -->
+    <section id="presentacion" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Primer encuentro</span>
+                <h2>Nos presentamos</h2>
+                <p class="subtitle">Compartiendo historias, reconociéndonos, tejiendo comunidad</p>
+            </div>
+
+            <div class="presentation-grid">
+                <div class="presentation-text">
+                    <h3>¿Cómo nos presentamos?</h3>
+                    <p>Este es nuestro primer encuentro como comunidad. Nos presentamos en el <strong>Padlet colaborativo</strong>, un espacio donde cada uno comparte quién es, de dónde viene, qué lo trae a este taller.</p>
+                    <ul>
+                        <li>Compartir tu nombre, rol, experiencia</li>
+                        <li>Contar una expectativa o curiosidad</li>
+                        <li>Dejar una huella de tu presencia en la comunidad</li>
+                        <li>Reconocer y comentar las presentaciones de otros</li>
+                    </ul>
+                    <p class="highlight-text">
+                        La presentación no es un trámite: es el primer acto de construcción de comunidad. Aquí comenzamos a conocernos más allá de nombres. Cada presentación es una huella que permanece.
+                    </p>
+                </div>
+                <div class="qr-container">
+                    <p class="qr-text">📱 Acceder al Padlet</p>
+                    <img src="images/qrnospresentamos.png" alt="QR para acceder al Padlet de presentación" class="qr-image">
+                    <p class="qr-link">
+                        O ingresa directamente:<br>
+                        <a href="https://padlet.com/educatecno/presentacion" target="_blank">https://padlet.com/educatecno/presentacion</a>
+                    </p>
+                    <button class="btn btn-primary btn-small" onclick="openModal('modal-padlet')" style="margin-top: 16px;">Abrir Padlet</button>
+                </div>
+            </div>
+        </div>
+
+    <!-- SECCIÓN: DE DÓNDE VENIMOS -->
+    <section id="origen" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestras raíces</span>
+                <h2>De dónde venimos</h2>
+                <p class="subtitle">Historias, trayectorias y caminos que nos traen hasta aquí</p>
+            </div>
+
+            <div class="origen-grid">
+                <div class="origen-text">
+                    <h3>Cada uno trae su casa a cuestas</h3>
+                    <p>
+                        Cuando llegamos a este taller, no venimos vacíos. Traemos nuestras historias, nuestras experiencias, 
+                        nuestras raíces. Cada uno carga con su "casita a cuestas": lo que aprendimos, lo que vivimos, 
+                        lo que nos forma.
+                    </p>
+                    <p style="margin-top: 16px;">
+                        <strong>"De dónde venimos"</strong> es un espacio para honrar esas historias. No es un formulario frío; 
+                        es una invitación a reflexionar sobre:
+                    </p>
+                    <ul style="margin-top: 12px;">
+                        <li><strong>Nuestras raíces:</strong> ¿De dónde vengo? ¿Qué experiencias me formaron?</li>
+                        <li><strong>Nuestros caminos:</strong> ¿Qué trayectoria me trae hasta aquí? ¿Qué aprendí en el camino?</li>
+                        <li><strong>Nuestras casas:</strong> ¿Qué llevo conmigo? ¿Qué valores, conocimientos, dudas cargo?</li>
+                        <li><strong>Nuestras conexiones:</strong> ¿Cómo mis raíces se conectan con las de otros?</li>
+                    </ul>
+                    <p style="margin-top: 20px; font-style: italic; color: #56707a;">
+                        Esta reflexión no es un requisito para aprobar. Es una oportunidad para conocernos más profundamente 
+                        como comunidad. Cuando sabemos de dónde viene cada uno, nos entendemos mejor.
+                    </p>
+                </div>
+                <div class="origen-image">
+                    <img src="images/ginoataucusi.png" alt="Chiuca con casita - Metáfora de raíces y trayectorias" class="origen-img">
+                    <p class="image-caption">Cada uno carga su historia, su casa, sus raíces</p>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top: 32px;">
+                <h3 style="color: var(--c6); margin-top: 0;">💭 Reflexión para compartir</h3>
+                <p style="margin: 12px 0 0 0;">
+                    Podés compartir tu reflexión en el <strong>Padlet de presentación</strong> o en el <strong>foro de la comunidad</strong>. 
+                    No es obligatorio, pero es valioso. Cada historia que compartimos enriquece al grupo.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SECCIÓN: DIAGNÓSTICO INICIAL -->
+    <section id="diagnostico" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Conocernos mejor</span>
+                <h2>Diagnóstico inicial</h2>
+                <p class="subtitle">Entender dónde estamos para saber hacia dónde vamos</p>
+            </div>
+
+            <div class="diagnostic-grid">
+                <div class="diagnostic-card">
+                    <div class="diagnostic-icon">🔍</div>
+                    <h3>¿Qué es?</h3>
+                    <p>Un espacio para reflexionar sobre tus conocimientos previos, experiencias y expectativas. No es una evaluación de aprobado/desaprobado, sino una foto de dónde estamos como grupo.</p>
+                </div>
+                <div class="diagnostic-card">
+                    <div class="diagnostic-icon">🎯</div>
+                    <h3>¿Para qué?</h3>
+                    <p>Nos ayuda a entender qué sabemos, qué nos interesa profundizar, qué dudas tenemos. Con esta información, podemos diseñar mejor nuestro recorrido juntos.</p>
+                </div>
+                <div class="diagnostic-card">
+                    <div class="diagnostic-icon">📝</div>
+                    <h3>¿Cómo participas?</h3>
+                    <p>Accede al formulario, responde con honestidad y reflexión. Tus respuestas son confidenciales y nos permiten conocer mejor al grupo.</p>
+                </div>
+                <div class="diagnostic-card">
+                    <div class="diagnostic-icon">⏰</div>
+                    <h3>¿Cuándo?</h3>
+                    <p>Idealmente antes del primer encuentro sincrónico. Esto nos permite llegar preparados para un taller más rico y personalizado.</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 32px;">
+                <button class="btn btn-secondary" onclick="openModal('modal-diagnostico-proceso')">Entender el proceso</button>
+                <a href="https://www.jotform.com/report/26085633257806227" target="_blank" class="btn btn-primary" style="margin-left: 12px;">Acceder al reporte general del diagnóstico</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: RECORRIDO DEL AULA -->
+    <section id="recorrido" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Exploración</span>
+                <h2>Recorrido del aula virtual</h2>
+                <p class="subtitle">Dejando huellas, descubriendo espacios, navegando juntos</p>
+            </div>
+
+            <div class="highlight-box">
+                <p style="margin: 0; line-height: 1.8;">
+                    El aula virtual no es un depósito de contenidos: es un <strong>espacio vivo donde dejamos huellas</strong>. Cada vez que entras, descargas un recurso, participas en un foro o completas una actividad, estás marcando tu camino y contribuyendo a la construcción colectiva. Tus huellas importan.
+                </p>
+            </div>
+
+            <div class="accordion" style="margin-top: 28px;">
+                <div class="acc-item">
+                    <button class="acc-btn">
+                        <span>📍 Cómo navegar el aula</span>
+                        <span>+</span>
+                    </button>
+                    <div class="acc-content">
+                        <p>El aula está organizada por secciones temáticas. Cada una contiene:</p>
+                        <ul>
+                            <li>Explicaciones y recursos teóricos</li>
+                            <li>Actividades para hacer (individuales y grupales)</li>
+                            <li>Espacios de diálogo (foros, comentarios)</li>
+                            <li>Desafíos gamificados</li>
+                        </ul>
+                        <p>Navega según tu ritmo, pero siempre con la idea de que el aula es un espacio compartido donde todos aprendemos juntos.</p>
+                    </div>
+                </div>
+
+                <div class="acc-item">
+                    <button class="acc-btn">
+                        <span>✓ Marcar como hecho (Dejando huellas)</span>
+                        <span>+</span>
+                    </button>
+                    <div class="acc-content">
+                        <p>Cada actividad tiene un checkbox "Marcar como hecho". Esta es tu huella. Al marcar, le comunicas al grupo que completaste esa tarea, y también te ayuda a ti a ver tu progreso.</p>
+                        <p><strong>Consejo:</strong> No es solo para aprobar; es para celebrar tu avance y motivarte a seguir. Cada huella que dejas suma a la comunidad.</p>
+                    </div>
+                </div>
+
+                <div class="acc-item">
+                    <button class="acc-btn">
+                        <span>📥 Descargar recursos</span>
+                        <span>+</span>
+                    </button>
+                    <div class="acc-content">
+                        <p>Todos los recursos (PDFs, imágenes, videos, plantillas) están disponibles para descargar. Puedes trabajar offline, anotarlos, compartirlos con tu equipo.</p>
+                        <p><strong>Recuerda:</strong> Estos recursos son para tu aprendizaje y el de tu grupo. Respeta la autoría y cita cuando uses en otros contextos.</p>
+                    </div>
+                </div>
+
+                <div class="acc-item">
+                    <button class="acc-btn">
+                        <span>♿ Accesibilidad</span>
+                        <span>+</span>
+                    </button>
+                    <div class="acc-content">
+                        <p>El aula está diseñada para ser accesible a todos. Si encuentras dificultades:</p>
+                        <ul>
+                            <li>Usa lectores de pantalla (NVDA, JAWS)</li>
+                            <li>Ajusta el zoom y los colores según necesites</li>
+                            <li>Comunica cualquier barrera que encuentres</li>
+                            <li>Solicita formatos alternativos si lo necesitas</li>
+                        </ul>
+                        <p>La accesibilidad no es un extra; es un derecho. Cuéntanos si necesitas apoyo.</p>
+                    </div>
+                </div>
+
+                <div class="acc-item">
+                    <button class="acc-btn">
+                        <span>🔗 Acceder al aula</span>
+                        <span>+</span>
+                    </button>
+                    <div class="acc-content">
+                        <p>El aula virtual está en M00 (Moodle). Accede con tus credenciales:</p>
+                        <p style="font-weight: 600; color: var(--c3); margin: 16px 0;">
+                            <a href="https://virtual.um.edu.ar/course/view.php?id=31538&section=1#tabs-tree-start" target="_blank" style="color: var(--c3);">
+                                https://virtual.um.edu.ar/course/view.php?id=31538
+                            </a>
+                        </p>
+                        <p>Si tienes problemas de acceso, contacta al equipo de soporte técnico.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: GAMIFICACIÓN -->
+    <section id="gamificacion" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Motivación y logros</span>
+                <h2>Gamificación: Insignias y desafíos</h2>
+                <p class="subtitle">Aprender jugando, celebrando cada paso</p>
+            </div>
+
+            <div class="gamification-intro" style="background: linear-gradient(135deg, rgba(112,182,171,0.15) 0%, rgba(112,182,171,0.05) 100%); border-left: 4px solid var(--c3); padding: 28px; border-radius: 12px; margin-bottom: 32px;">
+                <p style="text-align: center; font-size: 1.05rem; line-height: 1.8; color: var(--c6);">
+                    La gamificación es una estrategia que usa <strong>elementos del juego</strong> para motivar el aprendizaje y construir comunidad. En este taller, no usamos todos los elementos (no hay "puntos" ni "rankings" competitivos), pero sí algunos que nos parecen valiosos:
+                </p>
+                <ul style="margin: 20px auto; max-width: 600px; text-align: center; list-style: none; padding: 0;">
+                    <li style="margin: 12px 0; font-size: 1rem; color: var(--c6);"><strong>Insignias:</strong> Reconocimiento visual de logros completados</li>
+                    <li style="margin: 12px 0; font-size: 1rem; color: var(--c6);"><strong>Desafíos:</strong> Actividades progresivas que te invitan a explorar más</li>
+                    <li style="margin: 12px 0; font-size: 1rem; color: var(--c6);"><strong>Narrativa:</strong> Una historia que une todo: el viaje de la comunidad</li>
+                    <li style="margin: 12px 0; font-size: 1rem; color: var(--c6);"><strong>Retroalimentación:</strong> Sabés siempre cómo vas y qué falta</li>
+                </ul>
+                <p style="margin-top: 24px; text-align: center; font-size: 1rem; line-height: 1.8; color: var(--c6);">
+                    <strong>¿De qué se trata la gamificación aquí?</strong> De hacer el aprendizaje más atractivo, significativo y colaborativo. No es competencia; es celebración. Cada insignia que ganas, suma a la historia colectiva del grupo.
+                </p>
+                <p style="margin-top: 16px; text-align: center; font-size: 0.95rem; color: #56707a;">
+                    <strong>Nota sobre transmedia:</strong> Nuestro enfoque es <strong>transmedia narrativo</strong>: la historia del aprendizaje se despliega a través de múltiples plataformas (aula, Telegram, encuentros sincrónicos, Padlet). Cada espacio suma a la narrativa colectiva de la comunidad.
+                </p>
+            </div>
+
+            <div class="badges-showcase" style="margin: 32px 0; padding: 24px; background: rgba(112,182,171,.1); border-radius: 20px;">
+                <h3 style="text-align: center; color: var(--c6); margin-bottom: 24px;">Tus insignias en el viaje</h3>
+                <div class="badges-grid">
+                    <div class="badge-item">
+                        <img src="images/1.png" alt="Primeros pasos" class="badge-img">
+                        <p class="badge-label">Primeros pasos</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/2.png" alt="Bonus Inicio" class="badge-img">
+                        <p class="badge-label">Bonus Inicio</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/3.png" alt="Antesala" class="badge-img">
+                        <p class="badge-label">Antesala</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/4.png" alt="Bonus Antesala" class="badge-img">
+                        <p class="badge-label">Bonus Antesala</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/5.png" alt="Desafío 1" class="badge-img">
+                        <p class="badge-label">Desafío 1</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/6.png" alt="Bonus Desafío 1" class="badge-img">
+                        <p class="badge-label">Bonus Desafío 1</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/7.png" alt="Desafío 2" class="badge-img">
+                        <p class="badge-label">Desafío 2</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/8.png" alt="Bonus Desafío 2" class="badge-img">
+                        <p class="badge-label">Bonus Desafío 2</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/9.png" alt="Diálogo en foro" class="badge-img">
+                        <p class="badge-label">Diálogo en foro</p>
+                    </div>
+                    <div class="badge-item">
+                        <img src="images/10.png" alt="Aprobado" class="badge-img">
+                        <p class="badge-label">Aprobado</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="gamification-card">
+                    <div class="card-icon">🎖️</div>
+                    <h3>Insignias</h3>
+                    <p>Reconocimiento visual de logros. Cada desafío completado te otorga una insignia. Colecciónalas y celebra tu avance.</p>
+                    <button class="btn-expand" onclick="openModal('modal-insignias')">Conocer insignias</button>
+                </div>
+                <div class="gamification-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Dinámicas de juego</h3>
+                    <p>Desafíos, competencias amistosas, colaboraciones. Cada actividad tiene una dinámica que la hace más atractiva y significativa.</p>
+                    <button class="btn-expand" onclick="openModal('modal-dinamicas')">Ver dinámicas</button>
+                </div>
+                <div class="gamification-card">
+                    <div class="card-icon">📖</div>
+                    <h3>Narrativa</h3>
+                    <p>Nuestro viaje tiene una historia: comenzamos como desconocidos, nos convertimos en comunidad, y juntos construimos conocimiento.</p>
+                    <button class="btn-expand" onclick="openModal('modal-narrativa')">Entender la narrativa</button>
+                </div>
+                <div class="gamification-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Características</h3>
+                    <p>Progresión clara, retroalimentación inmediata, desafíos escalables, celebración de logros. Todo diseñado para mantener la motivación.</p>
+                    <button class="btn-expand" onclick="openModal('modal-caracteristicas')">Más detalles</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: COMUNIDAD -->
+    <section id="comunidad" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Conexión</span>
+                <h2>Nuestra comunidad en Telegram</h2>
+                <p class="subtitle">Un espacio para dialogar, compartir y apoyarse</p>
+            </div>
+
+            <div class="community-grid">
+                <div class="community-text">
+                    <h3>¿Por qué Telegram?</h3>
+                    <p>Telegram es nuestro espacio de comunicación rápida, informal y cercana. Aquí compartimos:</p>
+                    <ul>
+                        <li>Anuncios y recordatorios importantes</li>
+                        <li>Recursos, links y materiales útiles</li>
+                        <li>Preguntas, dudas y respuestas en tiempo real</li>
+                        <li>Celebraciones, memes, momentos de comunidad</li>
+                        <li>Apoyo mutuo entre compañeros</li>
+                    </ul>
+                    <p class="highlight-text">
+                        Telegram es donde la comunidad "respira". Es el corazón informal del taller, complementario al aula formal. Aquí dejamos huellas de nuestras conversaciones y conexiones.
+                    </p>
+                    <a href="https://t.me/+F5eRPY07ezw3MjAx" target="_blank" class="btn btn-secondary">Sumarse a Telegram</a>
+                </div>
+                <div>
+                    <img src="images/Telegram_2019_Logo.svg.png" alt="Logo de Telegram" class="section-img" style="max-width: 300px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: COCINA DEL AULA -->
+    <section id="cocina" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Transparencia pedagógica</span>
+                <h2>Cocina del aula</h2>
+                <p class="subtitle">El atrás de cómo hicimos cada cosa</p>
+            </div>
+
+            <div class="cocina-intro">
+                <p>
+                    <strong>"Cocina del aula"</strong> es el espacio donde mostramos el <strong>atrás de cómo hicimos cada cosa</strong>. 
+                    A través de <strong>videos caseros sin edición</strong>, explicamos procedimientos, compartimos dudas, damos consejos y mostramos cómo pensamos el diseño pedagógico.
+                </p>
+                <p style="margin-top: 12px;">
+                    No son videos pulidos: son conversaciones genuinas donde podés ver cómo tomamos decisiones, qué nos cuestionamos, cómo resolvemos problemas. 
+                    Es una invitación a <strong>desmitificar la enseñanza</strong> y a que vos también preguntes, sugieran y co-diseñes con nosotros.
+                </p>
+            </div>
+
+            <div class="grid-3">
+                <div class="cocina-card">
+                    <div class="cocina-icon">🎬</div>
+                    <h3>Videos caseros</h3>
+                    <p>Grabados sin edición, con la cámara del celular. Así es como realmente pensamos y trabajamos. Auténtico, cercano, real.</p>
+                </div>
+                <div class="cocina-card">
+                    <div class="cocina-icon">🤔</div>
+                    <h3>Nuestras dudas</h3>
+                    <p>Mostramos qué nos cuestionamos, qué no sabemos, cómo buscamos respuestas. Porque la enseñanza también es un proceso de aprendizaje.</p>
+                </div>
+                <div class="cocina-card">
+                    <div class="cocina-icon">💡</div>
+                    <h3>Consejos y trucos</h3>
+                    <p>Compartimos lo que aprendimos, lo que funciona, lo que no. Pequeños secretos para hacer más llevadero el aprendizaje virtual.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top: 28px;">
+                <p style="margin: 0; line-height: 1.8;">
+                    <strong>¿Tenés dudas sobre cómo funciona algo?</strong> Podés sugerir temas para la "Cocina del aula". Nos encantaría explicar cómo pensamos el diagnóstico, por qué elegimos esta gamificación, cómo diseñamos los desafíos. Tu curiosidad nos inspira.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: RECURSOS -->
+    <section id="recursos" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Herramientas y enlaces</span>
+                <h2>Recursos</h2>
+                <p class="subtitle">Todo lo que necesitas para navegar el taller</p>
+            </div>
+
+            <div class="recursos-grid">
+                <div class="recurso-card">
+                    <div class="recurso-icon">🏫</div>
+                    <h3>Aula Virtual M00</h3>
+                    <p>El corazón del taller. Aquí están los contenidos, actividades, desafíos y espacios de colaboración.</p>
+                    <a href="https://virtual.um.edu.ar/course/view.php?id=31538" target="_blank" class="btn btn-secondary btn-small">Ir a M00</a>
+                </div>
+                <div class="recurso-card">
+                    <div class="recurso-icon">💬</div>
+                    <h3>Telegram</h3>
+                    <p>Comunidad en tiempo real. Anuncios, preguntas, apoyo mutuo y celebraciones.</p>
+                    <a href="https://t.me/+F5eRPY07ezw3MjAx" target="_blank" class="btn btn-secondary btn-small">Sumarse</a>
+                </div>
+                <div class="recurso-card">
+                    <div class="recurso-icon">📝</div>
+                    <h3>Padlet de presentación</h3>
+                    <p>Donde nos presentamos y comenzamos a tejer la comunidad. Comparte tu historia.</p>
+                    <a href="https://padlet.com/educatecno/presentacion" target="_blank" class="btn btn-secondary btn-small">Acceder</a>
+                </div>
+                <div class="recurso-card">
+                    <div class="recurso-icon">📊</div>
+                    <h3>Diagnóstico inicial</h3>
+                    <p>Formulario para reflexionar sobre tus conocimientos previos y expectativas.</p>
+                    <button class="btn btn-secondary btn-small" onclick="openModal('modal-diagnostico')">Acceder</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p><strong>Módulo 0 · Comunidades Virtuales de Aprendizaje</strong></p>
+        <p>Especialización en Educación Virtual y Abierta (EVA) · Universidad de Mendoza</p>
+        <p style="font-size: 0.9rem; margin-top: 20px;">Diseñado con ❤️ para aprender juntos, dejando huellas en la comunidad</p>
+    </footer>
+
+    <!-- MODALES -->
+
+    <!-- Modal: ¿Por qué taller? -->
+    <div id="modal-taller" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-taller')">✕</button>
+            <h2>¿Por qué hablamos de taller?</h2>
+            <p>
+                Un <strong>taller</strong> es fundamentalmente diferente a un módulo tradicional. Mientras que un módulo es una unidad de contenidos, 
+                un taller es un <strong>espacio de hacer, experimentar y aprender juntos</strong>.
+            </p>
+            <h3>Diferencias clave</h3>
+            <table class="modal-table">
+                <tr>
+                    <th>Aspecto</th>
+                    <th>Módulo</th>
+                    <th>Taller</th>
+                </tr>
+                <tr>
+                    <td><strong>Foco</strong></td>
+                    <td>Contenidos</td>
+                    <td>Experiencia y participación</td>
+                </tr>
+                <tr>
+                    <td><strong>Rol del estudiante</strong></td>
+                    <td>Receptor</td>
+                    <td>Protagonista activo</td>
+                </tr>
+                <tr>
+                    <td><strong>Interacción</strong></td>
+                    <td>Principalmente individual</td>
+                    <td>Colaborativa y comunitaria</td>
+                </tr>
+                <tr>
+                    <td><strong>Evaluación</strong></td>
+                    <td>Calificación de tareas</td>
+                    <td>Reconocimiento de logros y aprendizaje</td>
+                </tr>
+                <tr>
+                    <td><strong>Objetivo</strong></td>
+                    <td>Transmitir información</td>
+                    <td>Construir comunidad y conocimiento</td>
+                </tr>
+            </table>
+            <p style="margin-top: 20px;">
+                En este taller, el objetivo es que <strong>aprendas con otros, desde otros y para otros</strong>. 
+                La comunidad no es un efecto secundario; es el corazón del proceso. Cada huella que dejas importa.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Viaje compartido -->
+    <div id="modal-viaje" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-viaje')">✕</button>
+            <h2>Un viaje compartido</h2>
+            <p>
+                Cuando decimos que el taller es un "viaje", no es una metáfora casual. Es una forma de entender el aprendizaje como un <strong>proceso de transformación colectiva</strong>.
+            </p>
+            <h3>¿Qué significa?</h3>
+            <ul>
+                <li><strong>Tiene un inicio:</strong> Nos encontramos como desconocidos, con expectativas y dudas.</li>
+                <li><strong>Tiene paradas:</strong> Momentos de reflexión, celebración, revisión del camino recorrido.</li>
+                <li><strong>Tiene compañeros:</strong> No viajamos solos. Cada uno aporta su experiencia, preguntas y perspectivas.</li>
+                <li><strong>Tiene destino:</strong> No es un viaje sin rumbo. Sabemos hacia dónde vamos: construir una comunidad de aprendizaje.</li>
+                <li><strong>Deja huellas:</strong> Cada paso que damos, cada acción que realizamos, queda marcada en la comunidad.</li>
+            </ul>
+            <p style="margin-top: 16px;">
+                En un viaje, lo importante no es solo llegar al destino, sino <strong>quiénes somos cuando llegamos</strong> y <strong>qué aprendimos en el camino</strong>.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Aprender jugando -->
+    <div id="modal-juego" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-juego')">✕</button>
+            <h2>Aprender poniendo en juego</h2>
+            <p>
+                Un taller invita a <strong>explorar, dialogar, probar, compartir y revisar</strong>. No es pasivo; es activo, reflexivo, colaborativo.
+            </p>
+            <h3>¿Cómo lo hacemos?</h3>
+            <ul>
+                <li><strong>Exploración:</strong> Descubrís el aula, los recursos, las posibilidades. No todo está masticado.</li>
+                <li><strong>Diálogo:</strong> Conversamos en Telegram, en foros, en encuentros. Tus preguntas importan.</li>
+                <li><strong>Prueba:</strong> Hacés las actividades, cometés errores, aprendés de ellos.</li>
+                <li><strong>Compartir:</strong> Tus logros, dudas y aprendizajes enriquecen a la comunidad.</li>
+                <li><strong>Revisar:</strong> Reflexionamos sobre lo hecho, lo aprendido, lo que podemos mejorar.</li>
+            </ul>
+            <p style="margin-top: 16px;">
+                Este ciclo de exploración, acción y reflexión es lo que hace que el aprendizaje sea real y significativo.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Comunidad se cultiva -->
+    <div id="modal-comunidad-cultiva" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-comunidad-cultiva')">✕</button>
+            <h2>La comunidad se cultiva</h2>
+            <p>
+                La comunidad no aparece por magia. Se cultiva, se siembra, se riega. Requiere intención, cuidado y participación de todos.
+            </p>
+            <h3>¿Cómo cultivamos comunidad?</h3>
+            <ul>
+                <li><strong>Reconocimiento:</strong> Vemos y valoramos a cada persona, sus aportes, sus preguntas.</li>
+                <li><strong>Escucha activa:</strong> No solo hablamos; escuchamos genuinamente lo que otros dicen.</li>
+                <li><strong>Interaprendizaje:</strong> Aprendemos unos de otros. Cada compañero es también maestro.</li>
+                <li><strong>Cuidado mutuo:</strong> Nos apoyamos, nos ayudamos, celebramos juntos.</li>
+                <li><strong>Espacios seguros:</strong> Donde es posible preguntar sin miedo, equivocarse sin vergüenza.</li>
+                <li><strong>Huellas compartidas:</strong> Cada participación deja una marca que enriquece a todos.</li>
+            </ul>
+            <p style="margin-top: 16px;">
+                La virtualidad no impide esto. De hecho, puede profundizarlo si somos intencionales. 
+                Aquí, la comunidad es el corazón del taller.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Insignias -->
+    <div id="modal-insignias" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-insignias')">✕</button>
+            <h2>Insignias: Reconocimiento de logros</h2>
+            <p>
+                Cada insignia es un reconocimiento visual de un logro. No es solo un símbolo; es la celebración de tu esfuerzo y aprendizaje.
+            </p>
+            <h3>Insignias del taller</h3>
+            <ul>
+                <li><strong>🏃 Primeros pasos:</strong> Completaste el inicio y la antesala. ¡Bienvenido a la comunidad!</li>
+                <li><strong>⭐ Bonus Inicio:</strong> Exploraste más en la fase inicial. Excelente dedicación.</li>
+                <li><strong>🗣️ Antesala:</strong> Participaste activamente en la preparación. Tu voz importa.</li>
+                <li><strong>⭐ Bonus Antesala:</strong> Profundizaste en la antesala. Vas más allá.</li>
+                <li><strong>🎯 Desafío 1:</strong> Trabajaste en equipo y completaste el primer desafío.</li>
+                <li><strong>⭐ Bonus Desafío 1:</strong> Exploraste más allá en el primer desafío.</li>
+                <li><strong>🎯 Desafío 2:</strong> Profundizaste y completaste el segundo desafío.</li>
+                <li><strong>⭐ Bonus Desafío 2:</strong> Exploraste más allá en el segundo desafío.</li>
+                <li><strong>💬 Diálogo en foro:</strong> Participaste activamente en los espacios de diálogo comunitario.</li>
+                <li><strong>🏆 Aprobado:</strong> Juntaste las 4 insignias obligatorias + 2 bonus. ¡Eres parte de la comunidad!</li>
+            </ul>
+            <p style="margin-top: 16px;">
+                Las insignias no son competencia; son celebración. Cada una que ganas, suma a la historia colectiva del grupo.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Dinámicas de juego -->
+    <div id="modal-dinamicas" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-dinamicas')">✕</button>
+            <h2>Dinámicas de juego</h2>
+            <p>
+                Las dinámicas son las "reglas del juego" que hacen el aprendizaje más atractivo, desafiante y significativo.
+            </p>
+            <h3>Dinámicas en nuestro taller</h3>
+            <ul>
+                <li><strong>Desafíos progresivos:</strong> Comenzamos fácil y vamos aumentando la dificultad.</li>
+                <li><strong>Colaboración:</strong> Muchas actividades se hacen en equipo. Juntos somos más fuertes.</li>
+                <li><strong>Competencia amistosa:</strong> A veces hay "carreras" o "puntuaciones", pero siempre en tono de juego.</li>
+                <li><strong>Exploración libre:</strong> Hay espacios donde podés experimentar sin presión de calificación.</li>
+                <li><strong>Retroalimentación inmediata:</strong> Sabés rápidamente cómo te fue, qué mejorar.</li>
+            </ul>
+            <p style="margin-top: 16px;">
+                El objetivo es mantener la motivación alta y hacer que el aprendizaje sea divertido, sin perder profundidad.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Narrativa -->
+    <div id="modal-narrativa" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-narrativa')">✕</button>
+            <h2>La narrativa del viaje</h2>
+            <p>
+                Nuestro taller tiene una historia que se despliega a lo largo del tiempo. Es la narrativa que une todo.
+            </p>
+            <h3>Actos de la narrativa</h3>
+            <ul>
+                <li><strong>Acto 1 - Encuentro:</strong> Nos conocemos, nos presentamos, exploramos el aula. Es el "érase una vez".</li>
+                <li><strong>Acto 2 - Desafío:</strong> Enfrentamos desafíos, trabajamos juntos, aprendemos. Es donde la historia se complica.</li>
+                <li><strong>Acto 3 - Transformación:</strong> Nos damos cuenta de que somos una comunidad, que aprendimos juntos. Es el clímax.</li>
+                <li><strong>Acto 4 - Celebración:</strong> Reconocemos logros, compartimos aprendizajes, nos despedimos (pero no para siempre).</li>
+            </ul>
+            <p style="margin-top: 16px;">
+                Esta narrativa no es solo decorativa. Es lo que da sentido a cada actividad, a cada desafío, a cada encuentro.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Características de gamificación -->
+    <div id="modal-caracteristicas" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-caracteristicas')">✕</button>
+            <h2>Características de la gamificación</h2>
+            <p>
+                La gamificación en nuestro taller se basa en principios pedagógicos sólidos.
+            </p>
+            <h3>Características clave</h3>
+            <ul>
+                <li><strong>Progresión clara:</strong> Siempre sabés dónde estás en el camino y qué falta.</li>
+                <li><strong>Retroalimentación inmediata:</strong> Completás una actividad y sabés cómo te fue.</li>
+                <li><strong>Desafíos escalables:</strong> Empezamos fácil y vamos aumentando la dificultad según tu ritmo.</li>
+                <li><strong>Celebración de logros:</strong> Cada insignia es una celebración, no un castigo por lo que falta.</li>
+                <li><strong>Autonomía:</strong> Podés elegir tu camino, tu ritmo, tus desafíos bonus.</li>
+                <li><strong>Propósito:</strong> Todo lo que hacés tiene sentido. No es solo "para aprobar".</li>
+            </ul>
+            <p style="margin-top: 16px;">
+                Estas características hacen que el aprendizaje sea motivador, significativo y sostenible.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Diagnóstico - Entender el proceso -->
+    <div id="modal-diagnostico-proceso" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-diagnostico-proceso')">✕</button>
+            <h2>Entender el proceso de diagnóstico</h2>
+            <p>
+                El diagnóstico inicial es una herramienta pedagógica que nos ayuda a conocer mejor al grupo y personalizar el acompañamiento.
+            </p>
+            <h3>¿Cómo funciona?</h3>
+            <ul>
+                <li><strong>Recolección:</strong> Respondés un formulario con preguntas sobre tus conocimientos previos, experiencias y expectativas.</li>
+                <li><strong>Análisis:</strong> Procesamos las respuestas para identificar patrones, fortalezas y áreas de interés del grupo.</li>
+                <li><strong>Retroalimentación:</strong> Con esta información, ajustamos el taller, proponemos recursos específicos y personalizamos el acompañamiento.</li>
+                <li><strong>Reflexión conjunta:</strong> En encuentros sincrónicos, compartimos hallazgos y construimos juntos cómo queremos aprender.</li>
+            </ul>
+            <h3>¿Qué información recopilamos?</h3>
+            <ul>
+                <li>Experiencia previa con educación virtual</li>
+                <li>Conocimientos sobre comunidades de aprendizaje</li>
+                <li>Expectativas del taller</li>
+                <li>Dudas o preocupaciones</li>
+                <li>Disponibilidad y preferencias de comunicación</li>
+            </ul>
+            <p style="margin-top: 20px; font-style: italic; color: #56707a;">
+                <strong>Importante:</strong> Tus respuestas son confidenciales. No se trata de un examen, sino de una conversación que nos ayuda a construir juntos un espacio mejor.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Padlet -->
+    <div id="modal-padlet" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-padlet')">✕</button>
+            <h2>Nos presentamos en el Padlet</h2>
+            <p>
+                El Padlet es un espacio colaborativo donde cada uno comparte quién es, de dónde viene, qué lo trae a este taller.
+            </p>
+            <p style="margin-top: 16px; text-align: center;">
+                <strong>Accede aquí:</strong><br>
+                <a href="https://padlet.com/educatecno/presentacion" target="_blank" style="color: var(--c3); font-weight: 600;">
+                    https://padlet.com/educatecno/presentacion
+                </a>
+            </p>
+            <p style="margin-top: 20px;">
+                O escanea el QR con tu celular para acceder directamente. Tu presentación es tu primera huella en la comunidad.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal: Diagnóstico -->
+    <div id="modal-diagnostico" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal-diagnostico')">✕</button>
+            <h2>Diagnóstico inicial</h2>
+            <p>
+                El diagnóstico es un formulario para reflexionar sobre tus conocimientos previos, experiencias y expectativas.
+            </p>
+            <p style="margin-top: 16px;">
+                <strong>Importante:</strong> No es una evaluación de aprobado/desaprobado. Es una foto de dónde estamos como grupo 
+                para que podamos diseñar mejor nuestro recorrido juntos.
+            </p>
+            <p style="margin-top: 16px; text-align: center;">
+                <a href="https://www.jotform.com/report/26085633257806227" target="_blank" class="btn btn-primary">
+                    Acceder al diagnóstico
+                </a>
+            </p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
